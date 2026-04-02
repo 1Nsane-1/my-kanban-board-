@@ -1,63 +1,68 @@
-<!doctype html>
-<html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Канбан-доска</title>
-    <link rel="stylesheet" href="css/style.css" />
-    <!-- Подключаем скрипт с defer, чтобы он выполнился после загрузки DOM -->
-    <script src="js/app.js" defer></script>
-  </head>
-  <body>
-    <header>
-      <h1>Управление проектами (Kanban Board)</h1>
-    </header>
+<h1>
+  ОБНОВА
+  <h1>
+    <!doctype html>
+    <html lang="ru">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Канбан-доска</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <!-- Подключаем скрипт с defer, чтобы он выполнился после загрузки DOM -->
+        <script src="js/app.js" defer></script>
+      </head>
+      <body>
+        <header>
+          <h1>Управление проектами (Kanban Board)</h1>
+        </header>
 
-    <main>
-      <!-- Панель управления (Форма) -->
-      <section class="control-panel">
-        <form id="task-form">
-          <input
-            type="text"
-            id="task-title"
-            placeholder="Название задачи (мин. 3 символа)"
-          />
+        <main>
+          <!-- Панель управления (Форма) -->
+          <section class="control-panel">
+            <form id="task-form">
+              <input
+                type="text"
+                id="task-title"
+                placeholder="Название задачи (мин. 3 символа)"
+              />
 
-          <select id="task-status">
-            <option value="todo">К выполнению</option>
-            <option value="in-progress">В процессе</option>
-            <option value="done">Готово</option>
-          </select>
+              <select id="task-status">
+                <option value="todo">К выполнению</option>
+                <option value="in-progress">В процессе</option>
+                <option value="done">Готово</option>
+              </select>
 
-          <input type="date" id="task-deadline" required />
+              <input type="date" id="task-deadline" required />
 
-          <button type="submit">Добавить задачу</button>
-        </form>
-        <div id="error-message" class="error hidden">
-          Название должно содержать минимум 3 символа!
-        </div>
-      </section>
+              <button type="submit">Добавить задачу</button>
+            </form>
+            <div id="error-message" class="error hidden">
+              Название должно содержать минимум 3 символа!
+            </div>
+          </section>
 
-      <!-- Игровая доска -->
-      <section class="board" id="kanban-board">
-        <!-- Колонка 1 -->
-        <div class="column" id="col-todo" data-status="todo">
-          <h2>К выполнению</h2>
-          <div class="task-container"></div>
-        </div>
+          <!-- Игровая доска -->
+          <section class="board" id="kanban-board">
+            <!-- Колонка 1 -->
+            <div class="column" id="col-todo" data-status="todo">
+              <h2>К выполнению</h2>
+              <div class="task-container"></div>
+            </div>
 
-        <!-- Колонка 2 -->
-        <div class="column" id="col-in-progress" data-status="in-progress">
-          <h2>В процессе</h2>
-          <div class="task-container"></div>
-        </div>
+            <!-- Колонка 2 -->
+            <div class="column" id="col-in-progress" data-status="in-progress">
+              <h2>В процессе</h2>
+              <div class="task-container"></div>
+            </div>
 
-        <!-- Колонка 3 -->
-        <div class="column" id="col-done" data-status="done">
-          <h2>Готово</h2>
-          <div class="task-container"></div>
-        </div>
-      </section>
-    </main>
-  </body>
-</html>
+            <!-- Колонка 3 -->
+            <div class="column" id="col-done" data-status="done">
+              <h2>Готово</h2>
+              <div class="task-container"></div>
+            </div>
+          </section>
+        </main>
+      </body>
+    </html>
+  </h1>
+</h1>
